@@ -2,7 +2,7 @@
 
 <!-- adc-guide-date=2026-12-19 -->
 
-A homepage full of model names makes newcomers assemble their own workflow. This guide adapts [Ace Data Cloud’s article on building a branded creative studio](https://platform.acedata.cloud/blog/turn-ai-tools-into-your-own-creative-studio) into a setup and acceptance test for one audience and one task. The example is a small newsletter team that needs a reviewed article draft and a matching illustration.
+A homepage full of model names makes newcomers assemble their own workflow. This guide adapts [Ace Data Cloud’s article on building a branded creative studio](https://platform.acedata.cloud/blog/turn-ai-tools-into-your-own-creative-studio?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=ai_creative_studio_readme_source_blog) into a setup and acceptance test for one audience and one task. The example is a small newsletter team that needs a reviewed article draft and a matching illustration.
 
 ## 1. Configure one journey on the system-assigned address
 
@@ -64,5 +64,5 @@ Change one setting at a time and rerun the failing check. Do not treat an admin 
 
 ## Sources
 
-- Ace Data Cloud — [Run AI tools as your own creative studio](https://platform.acedata.cloud/blog/turn-ai-tools-into-your-own-creative-studio)
-- Ace Data Cloud — [Launch and Troubleshooting](https://platform.acedata.cloud/documents/earning-whitelabel-unbrand)
+- Ace Data Cloud — [Run AI tools as your own creative studio](https://platform.acedata.cloud/blog/turn-ai-tools-into-your-own-creative-studio?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=ai_creative_studio_readme_source_blog)
+- Ace Data Cloud — [Launch and Troubleshooting](https://platform.acedata.cloud/documents/earning-whitelabel-unbrand?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=ai_creative_studio_readme_docs)
